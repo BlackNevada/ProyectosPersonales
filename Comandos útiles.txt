@@ -1,5 +1,5 @@
 //***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//
-# Author: BlackNevada;   Title: Comandos utiles by BlackNevada;   Version: 0.2.15;   Date: 2024/12/19
+# Author: BlackNevada;   Title: Comandos utiles by BlackNevada;   Version: 0.3.0;   Date: 2026/11/19
 //***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//
 #Section=Index:Begin
 
@@ -42,6 +42,9 @@ Opción2: Comando1 && Comando2
 
 Añadir repositorio flathub a flatpak
 flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+
+Ver archivos por tamaño por terminal
+ncdu
 
 //***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//
 # COMANDOS DE NAVEGACION DE DIRECTORIOS
@@ -226,6 +229,24 @@ Definición de algunos conceptos útiles
     HEAD: Last commit snapshot
     Index: Proposed next commit snapshot
     Working Directory: Sandbox
+
+
+
+//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//
+# ANIME
+
+Ver anime
+ani-cli-mx -t anime "nombre"
+
+Descargar anime
+ANI_CLI_DOWNLOAD_DIR="$HOME/Vídeos/Anime/Carpeta" ani-cli-mx -t anime -d -e 1 "nombre"
+
+Opciones
+ani-cli-mx
+    -t: tipo de contenido
+    -d: descarga
+    -e: episodios
+ --dub: dubbed
 
 //***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//***//
 # VERILOG
