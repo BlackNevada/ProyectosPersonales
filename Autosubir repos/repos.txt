@@ -1,3 +1,4 @@
 # Rutas relativas al directorio actual
+dicecloud-master
 ObsidianBackup
 ProyectosPersonales
